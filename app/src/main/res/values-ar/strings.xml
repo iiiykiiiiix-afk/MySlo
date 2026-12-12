@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Arabic (العربية) localization for Square.
+
+    Natural, idiomatic Modern Standard Arabic with full 6-category CLDR plural
+    forms and proper bidi isolation for signed numbers and measurements.
+-->
+<resources>
+    <string name="app_name">Square</string>
+
+    <!-- Shared -->
+    <string name="back">رجوع</string>
+    <string name="close">إغلاق</string>
+    <string name="skip">تخطي</string>
+    <string name="next_step">التالي</string>
+    <string name="copy">نسخ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="clear">مسح</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="log_out">تسجيل الخروج</string>
+    <string name="refresh">تحديث</string>
+    <string name="more">المزيد</string>
+    <string name="sort">ترتيب</string>
+    <string name="name">الاسم</string>
+    <string name="title">العنوان</string>
+    <string name="artist">الفنان</string>
+    <string name="album">الألبوم</string>
+    <string name="playlist">قائمة تشغيل</string>
+    <string name="duration">المدة</string>
+    <string name="tracks">الأغاني</string>
+    <string name="artists">الفنانون</string>
+    <string name="albums">الألبومات</string>
+    <string name="playlists">قوائم التشغيل</string>
+    <string name="shuffle">تشغيل عشوائي</string>
+    <string name="play">تشغيل</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="previous">السابق</string>
+    <string name="next">التالي</string>
+    <string name="repeat">تكرار</string>
+    <string name="reset">إعادة تعيين</string>
+    <string name="off">إيقاف</string>
+    <string name="queue">قائمة الانتظار</string>
+    <string name="lyrics">كلمات الأغنية</string>
+    <string name="watch_video">مشاهدة الفيديو</string>
+    <string name="effects">المؤثرات الصوتية</string>
+    <string name="cover">الغلاف</string>
+    <string name="devices">الأجهزة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="home">الرئيسية</string>
+    <string name="library">المكتبة</string>
+    <string name="search">البحث</string>
+    <string name="now_playing">قيد التشغيل الآن</string>
+    <string name="unofficial_client">تطبيق غير رسمي لحسابات Premium</string>
+    <string name="log_in_with_spotify">تسجيل الدخول عبر Spotify</string>
+    <string name="connect">ربط</string>
+    <string name="client_id">معرّف العميل (Client ID)</string>
+
+    <!-- Home -->
+    <string name="good_morning">صباح الخير</string>
+    <string name="good_afternoon">مساء الخير</string>
+    <string name="good_evening">مساء الخير</string>
+    <string name="feed_all">الكل</string>
+    <string name="feed_for_you">مخصص لك</string>
+    <string name="feed_releases">إصدارات جديدة</string>
+    <string name="your_playlists">قوائم التشغيل الخاصة بك</string>
+    <string name="listening_artists">فنانون تستمع إليهم</string>
+    <string name="play_again">استمع مجدداً</string>
+    <string name="on_repeat">الأكثر تكراراً مؤخراً</string>
+    <string name="jump_back_in">أكمل من حيث توقفت</string>
+    <string name="new_from_your_artists">جديد فنانيك المفضلين</string>
+    <string name="all_time_favourites">مفضلاتك على الإطلاق</string>
+    <string name="cannot_connect">تعذّر الاتصال بـ Spotify.</string>
+    <string name="rootlist_unavailable">قوائم التشغيل غير متاحة حالياً</string>
+
+    <!-- Library -->
+    <string name="recently_opened">الأكثر فتحاً مؤخراً</string>
+    <string name="spotify_order">ترتيب Spotify</string>
+    <string name="change_layout">تغيير العرض</string>
+    <string name="playlist_count">%1$d قائمة تشغيل</string>
+
+    <!-- Playlist, album, artist -->
+    <string name="playlist_order">ترتيب القائمة</string>
+    <string name="recently_added">المضافة حديثاً</string>
+    <string name="top_tracks">أشهر الأغاني</string>
+    <string name="search_in_tracks">ابحث في هذه الأغاني</string>
+    <string name="no_tracks">لا توجد أغاني</string>
+    <string name="no_results_for">لا توجد نتائج لـ «%1$s»</string>
+    <string name="more_tracks_coming">جارٍ تحميل المزيد من الأغاني…</string>
+    <string name="track_count_and_length"> · %1$d أغنية · %2$s</string>
+    <string name="hours_minutes">%1$d س %2$d د</string>
+    <string name="minutes_only">%1$d د</string>
+    <string name="artist_needs_app">فتح صفحة الفنان يتطلب تطبيق Spotify الخاص بك؛ قم بإعداده من شاشة البحث.</string>
+
+    <!-- Track menu -->
+    <string name="add_to_queue">إضافة إلى قائمة الانتظار</string>
+    <string name="add_to_playlist">إضافة إلى قائمة تشغيل</string>
+    <string name="copy_link">نسخ الرابط</string>
+    <string name="remove_from_playlist">إزالة من قائمة التشغيل</string>
+    <string name="queued">تمت الإضافة لقائمة الانتظار</string>
+    <string name="added_to">تمت الإضافة إلى %1$s</string>
+    <string name="no_playlists_in_account">لا توجد قوائم تشغيل في حسابك</string>
+    <string name="track_cannot_be_added">لا يمكن إضافة هذه الأغنية.</string>
+    <string name="connect_app_in_settings">اربط تطبيقك من الإعدادات.</string>
+    <string name="add_failed">تعذّرت الإضافة إلى %1$s. إذا لم تكن القائمة ملكك فلا يمكنك تعديلها.</string>
+
+    <!-- Player -->
+    <string name="play_on">التشغيل على</string>
+    <string name="no_devices">لا توجد أجهزة متاحة</string>
+    <string name="queue_empty">قائمة الانتظار فارغة</string>
+    <string name="no_lyrics">لا تتوفر كلمات لهذه الأغنية</string>
+    <string name="speed">السرعة</string>
+    <string name="pitch">حدة الصوت</string>
+    <string name="reverb">الصدى</string>
+    <string name="save_preset">حفظ الإعداد المسبق</string>
+    <string name="delete_preset">حذف %1$s</string>
+    <string name="shuffle_play">تشغيل عشوائي</string>
+    <string name="unnamed">بدون اسم</string>
+    <string name="preset_original">الأصلي</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">أغاني، فنانون، ألبومات، قوائم تشغيل</string>
+    <string name="search_prompt">ابحث عن شيء للاستماع إليه</string>
+
+    <!-- Settings -->
+    <string name="account">الحساب</string>
+    <string name="not_connected">غير متصل</string>
+    <string name="log_in_to_resume">سجّل الدخول للمتابعة</string>
+    <string name="connect_device">ربط جهاز</string>
+    <string name="web_api">واجهة Web API</string>
+    <string name="application">التطبيق</string>
+    <string name="connected">متصل</string>
+    <string name="disconnect">قطع الاتصال</string>
+    <string name="guide">الدليل</string>
+    <string name="see_setup_again">إعادة عرض خطوات الإعداد</string>
+    <string name="permissions_asked">الأذونات المطلوبة</string>
+    <string name="permissions_note">إذا تم ربط التطبيق قبل تحديث جديد فيجب إعادة ربطه لمنح الأذونات المضافة حديثاً؛ وإلا ستبقى الأقسام التي تعتمد عليها فارغة.</string>
+    <string name="developed_by">تطوير</string>
+    <string name="about">حول التطبيق</string>
+    <string name="version">الإصدار</string>
+    <string name="licences">التراخيص</string>
+    <string name="scope_top_artists">الفنانون الذين تستمع إليهم</string>
+    <string name="scope_history">سجل الاستماع</string>
+    <string name="scope_devices">قائمة الأجهزة</string>
+    <string name="scope_transfer">نقل التشغيل بين الأجهزة</string>
+    <string name="scope_private_playlists">الإضافة إلى قوائم التشغيل الخاصة</string>
+    <string name="scope_public_playlists">الإضافة إلى قوائم التشغيل العامة</string>
+    <string name="enter_client_id">أدخل معرّف العميل (Client ID).</string>
+    <string name="artist_playlists">قوائم تشغيل تضم هذا الفنان</string>
+    <string name="singles_and_eps">الأغاني المنفردة والألبومات القصيرة</string>
+    <string name="appears_on">يظهر في</string>
+    <string name="followers_count">%1$s متابع</string>
+    <string name="follow">متابعة</string>
+    <string name="following">تتابعه</string>
+    <string name="artists_you_follow">فنانون تتابعهم</string>
+    <string name="friends_listening">الأصدقاء</string>
+    <string name="friends_none">لا أحد يستمع الآن، أو لا يشارك أصدقاؤك نشاط استماعهم.</string>
+    <string name="just_now">الآن</string>
+    <string name="minutes_ago">منذ %1$d د</string>
+    <string name="hours_ago">منذ %1$d س</string>
+    <string name="days_ago">منذ %1$d ي</string>
+    <string name="shared_song">أغنية مشتركة</string>
+    <string name="spotify_links">روابط Spotify</string>
+    <string name="spotify_links_note">يمكن فتح روابط الأغاني والألبومات وقوائم التشغيل والفنانين هنا مباشرة. سيطلب Android موافقتك مرة واحدة.</string>
+    <string name="open_by_default">الفتح افتراضياً</string>
+    <string name="web_api_expired_title">انتهت صلاحية الجلسة</string>
+    <string name="web_api_expired_body">سجّل الدخول مجدداً إلى تطبيق Spotify الخاص بك لاستعادة البحث والصفحة الرئيسية.</string>
+    <string name="web_api_expired_action">تسجيل الدخول مجدداً</string>
+    <string name="later">لاحقاً</string>
+    <string name="needs_your_app">تحتاج إلى تطبيق Spotify الخاص بك: قم بإعداده من شاشة البحث.</string>
+
+    <!-- Web API setup -->
+    <string name="turn_on_search">تفعيل البحث</string>
+    <string name="web_api_explainer">يعمل البحث عبر واجهة Web API من Spotify والتي تفرض حد طلبات لكل تطبيق. أنشئ تطبيقاً في لوحة المطورين والصق معرّف العميل (Client ID) هنا لتحصل على حصة خاصة بك وحدك.</string>
+    <string name="redirect_uri_note">يجب إضافة رابط إعادة التوجيه (Redirect URI) هذا تماماً إلى التطبيق:</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_start">ابدأ الاستماع</string>
+    <string name="onboarding_welcome_1">موسيقاك على Spotify، مع كلمات الأغاني والخلفيات المتحركة والمؤثرات الصوتية.</string>
+    <string name="onboarding_welcome_2">يتطلب حساب Spotify Premium.</string>
+    <string name="onboarding_welcome_3">خطوتان وتصبح جاهزاً. خمس دقائق لمرة واحدة فقط.</string>
+    <string name="onboarding_login_title">1. تسجيل الدخول إلى Spotify</string>
+    <string name="onboarding_login_1">سيفتح المتصفح على صفحة Spotify. امنح الإذن، وسيعود بك تلقائياً إلى هنا.</string>
+    <string name="onboarding_login_2">أنت تكتب كلمة مرورك في صفحة Spotify الرسمية فقط: لا يطّلع Square عليها أبداً.</string>
+    <string name="onboarding_login_done">تم تسجيل الدخول</string>
+    <string name="onboarding_key_title">2. إنشاء مفتاحك الخاص</string>
+    <string name="onboarding_key_intro">يعتمد البحث والاقتراحات على واجهة Spotify API والتي تتطلب مفتاحاً شخصياً. الأمر يستغرق دقيقة واحدة، وهو مجاني ولا يحتاج إلى بطاقة دفع.</string>
+    <string name="onboarding_open_dashboard">فتح لوحة المطورين</string>
+    <string name="onboarding_step_login">سجّل الدخول بنفس حساب Spotify الخاص بك.</string>
+    <string name="onboarding_step_create">في الزاوية العلوية، اضغط على «Create app».</string>
+    <string name="onboarding_step_names">اسم التطبيق والوصف (App name / description): اكتب ما تشاء، مثل Square. واترك خانة الموقع (Website) فارغة.</string>
+    <string name="onboarding_step_redirect">رابط إعادة التوجيه (Redirect URI): الصق السطر أدناه واضغط «Add». تأكد من ظهوره في القائمة أسفل الحقل وإلا فلن يتم حفظه.</string>
+    <string name="onboarding_step_api">أسفل «Which API/SDKs are you planning to use?» حدّد خيار Web API.</string>
+    <string name="onboarding_step_terms">وافق على الشروط واضغط «Save».</string>
+    <string name="onboarding_step_client_id">في صفحة التطبيق اضغط «Settings»: ستجد Client ID أسفل «Basic Information». قم بنسخه.</string>
+    <string name="onboarding_step_secret">لا حاجة إلى Client secret: لا تنسخه ولا تدخله في أي مكان.</string>
+    <string name="onboarding_paste_title">3. لصق معرّف العميل (Client ID)</string>
+    <string name="onboarding_paste_done">تم بنجاح: تم تفعيل البحث والاقتراحات.</string>
+    <string name="onboarding_key_linked">تم ربط المفتاح</string>
+    <string name="onboarding_paste_hint">الصق معرّف العميل هنا واضغط ربط. سيفتح المتصفح مرة أخيرة للتأكيد.</string>
+    <string name="onboarding_paste_error">إذا أظهر المتصفح خطأ، ارجع خطوة واحدة: غالباً لم تتم إضافة Redirect URI إلى القائمة.</string>
+    <string name="onboarding_done_title">أنت جاهز الآن</string>
+    <string name="onboarding_done_1">تضم الرئيسية قوائم التشغيل الخاصة بك، وأيقونة البحث تبحث في الكتالوج بالكامل.</string>
+    <string name="onboarding_done_2">في المشغّل، اسحب لتغيير الأغنية وافتح الكلمات وقائمة الانتظار والمؤثرات من الشريط أسفل الغلاف.</string>
+    <string name="onboarding_done_3">يمكنك عرض هذا الدليل مجدداً من الإعدادات بالضغط على صورتك في الصفحة الرئيسية.</string>
+
+    <!-- Auth & Settings -->
+    <string name="browser_return">يمكنك العودة إلى التطبيق الآن.</string>
+    <string name="language">اللغة</string>
+    <string name="system_language">لغة الجهاز</string>
+    <string name="presets">الإعدادات المسبقة</string>
+    <string name="check_for_updates">التحقق من التحديثات</string>
+    <string name="update_checking">جارٍ التحقق…</string>
+    <string name="update_none">التطبيق محدّث</string>
+    <string name="update_available">الإصدار %1$s متاح</string>
+    <string name="update_downloading">جارٍ التنزيل…</string>
+    <string name="update_installing">بانتظار تأكيدك للتثبيت</string>
+    <string name="update_needs_permission">السماح بالتثبيت — اضغط هنا</string>
+    <string name="update_failed">تعذّر التحقق — اضغط للمحاولة مجدداً</string>
+    <string name="quality">جودة الصوت</string>
+    <string name="backend">مصدر الموسيقى</string>
+    <string name="backend_spotify">Spotify</string>
+    <string name="backend_youtube">YouTube Music</string>
+    <string name="backend_note">يعمل Spotify بحسابك الخاص: مكتبتك وقوائمك وأجهزتك. أما YouTube Music فيعمل فوراً بدون تسجيل دخول للبحث والتشغيل، ويمكنك تسجيل الدخول لإظهار قوائمك. تغيير المصدر يعيد تشغيل المقطع الحالي.</string>
+    <string name="backend_choice_title">من أين تود الاستماع؟</string>
+    <string name="backend_choice_subtitle">يمكنك اختيار المصدر الآخر لاحقاً من الإعدادات.</string>
+    <string name="backend_choice_spotify_note">حسابك الخاص: مكتبتك وقوائم التشغيل وأجهزة Connect. يتطلب تسجيل دخول وإعداداً بسيطاً.</string>
+    <string name="backend_choice_youtube_note">الكتالوج الكامل متاح للبحث والتشغيل فوراً بدون حساب، مع إمكانية تسجيل الدخول لاحقاً لمكتبتك.</string>
+    <string name="backend_choice_changeable">يمكنك تغيير هذا الاختيار في أي وقت من الإعدادات.</string>
+    <string name="youtube_home_empty">ابحث عن أي أغنية لبدء الاستماع، وسيظهر ما تستمع إليه هنا.</string>
+    <string name="trending_now">الرائج الآن</string>
+    <string name="popular_playlists">قوائم تشغيل شائعة</string>
+    <string name="youtube_account">حساب YouTube</string>
+    <string name="youtube_sign_in">تسجيل الدخول بحساب Google</string>
+    <string name="youtube_sign_in_note">اختياري. البحث والتشغيل يعملان بدونه؛ تسجيل الدخول يضيف قوائم التشغيل الخاصة بك.</string>
+    <string name="youtube_sign_out">تسجيل الخروج</string>
+    <string name="quality_auto">تلقائي</string>
+    <string name="quality_high">عالية</string>
+    <string name="quality_medium">متوسطة</string>
+    <string name="quality_low">منخفضة</string>
+    <string name="quality_auto_note">أعلى جودة على شبكة Wi-Fi، وجودة أقل درجة واحدة على بيانات الهاتف.</string>
+    <string name="quality_restarts">تغيير الجودة يعيد تحميل المقطع قيد التشغيل.</string>
+    <string name="premium_required">يتطلب Square اشتراك Spotify Premium. يمكن للحساب المجاني تسجيل الدخول، لكن Spotify لا يتيح البث لتطبيقات كهذا.</string>
+    <string name="new_playlist">قائمة تشغيل جديدة</string>
+    <string name="rename">إعادة تسمية</string>
+    <string name="delete">حذف</string>
+    <string name="playlist_name">اسم قائمة التشغيل</string>
+    <string name="create">إنشاء</string>
+    <string name="update_prompt">هل تريد تنزيل التحديث وتثبيته الآن؟</string>
+    <string name="update_prompt_size">هل تريد تنزيل التحديث وتثبيته الآن؟ (%1$s)</string>
+    <string name="update_later">لاحقاً</string>
+    <string name="update_install">تثبيت</string>
+    <string name="download_get_app">تثبيت YTDLnis</string>
+    <string name="download_with">التنزيل عبر YTDLnis</string>
+    <string name="crossfade">التداخل الصوتي</string>
+    <string name="crossfade_off">إيقاف</string>
+    <string name="crossfade_seconds">%1$d ثانية</string>
+    <string name="crossfade_note">تندمج نهاية الأغنية بسلاسة مع بداية الأغنية التالية عند انتهائها تلقائياً، وليس عند التخطي اليدوي.</string>
+    <string name="page_playback">التشغيل</string>
+    <string name="page_app">التطبيق</string>
+    <string name="page_account_summary">حسابك وتطبيق Web API وتسجيل الخروج</string>
+    <string name="page_playback_summary">مصدر الموسيقى وجودة الصوت والتداخل الصوتي</string>
+    <string name="page_app_summary">اللغة</string>
+    <string name="page_about_summary">الإصدار والأذونات والتراخيص والمطوّر</string>
+    <string name="playing_on">قيد التشغيل على %1$s</string>
+    <string name="switching">جارٍ التبديل…</string>
+    <string name="in_a_playlist">مضافة بالفعل إلى قائمة تشغيل</string>
+    <string name="effect_quality">جودة المؤثرات</string>
+    <string name="effect_quality_high">دقيقة</string>
+    <string name="effect_quality_high_note">أفضل جودة للموسيقى، مع استهلاك أعلى للبطارية.</string>
+    <string name="effect_quality_light">خفيفة</string>
+    <string name="effect_quality_light_note">أخف على الأجهزة الأقدم، مع دقة أقل قليلاً في النبضات السريعة.</string>
+    <string name="liked_songs">الأغاني المعجب بها</string>
+    <string name="pinned">مثبّتة</string>
+    <string name="pin">تثبيت في الأعلى</string>
+    <string name="unpin">إلغاء التثبيت</string>
+    <string name="radio">راديو</string>
+
+    <!-- Extracted errors, presets, units and device labels -->
+    <string name="liked_songs_need_app">تتطلب الأغاني المعجب بها تطبيق Spotify الخاص بك.</string>
+    <string name="no_audio_stream">لا يتوفر مسار صوتي لهذه الأغنية.</string>
+    <string name="engine_unavailable">محرك تشغيل Spotify غير متوفر في هذا الإصدار.</string>
+    <string name="preset_slowed_reverb">بطيء + صدى</string>
+    <string name="preset_sped_up">مُسرّع</string>
+    <string name="semitones_format">\u200E%1$+.1f\u200E نصف نغمة</string>
+    <string name="megabytes_format">\u200E%1$.1f\u200E م.ب</string>
+    <string name="compact_millions">\u200E%1$.1f\u200E مليون</string>
+    <string name="compact_thousands">\u200E%1$d\u200E ألف</string>
+    <string name="language_note">اختر لغة التطبيق المفضلة. يتم تطبيق التغيير فوراً دون إعادة التشغيل.</string>
+    <string name="device_type_computer">كمبيوتر</string>
+    <string name="device_type_smartphone">هاتف ذكي</string>
+    <string name="device_type_tablet">جهاز لوحي</string>
+    <string name="device_type_speaker">مكبر صوت</string>
+    <string name="device_type_tv">تلفاز</string>
+
+    <!-- Plurals (Full Arabic 6-form CLDR support) -->
+    <plurals name="playlist_count">
+        <item quantity="zero">لا توجد قوائم تشغيل</item>
+        <item quantity="one">قائمة تشغيل واحدة</item>
+        <item quantity="two">قائمتا تشغيل</item>
+        <item quantity="few">%1$d قوائم تشغيل</item>
+        <item quantity="many">%1$d قائمة تشغيل</item>
+        <item quantity="other">%1$d قائمة تشغيل</item>
+    </plurals>
+    <plurals name="track_count_and_length">
+        <item quantity="zero"> · لا توجد أغاني · %2$s</item>
+        <item quantity="one"> · أغنية واحدة · %2$s</item>
+        <item quantity="two"> · أغنيتان · %2$s</item>
+        <item quantity="few"> · %1$d أغاني · %2$s</item>
+        <item quantity="many"> · %1$d أغنية · %2$s</item>
+        <item quantity="other"> · %1$d أغنية · %2$s</item>
+    </plurals>
+    <plurals name="crossfade_seconds">
+        <item quantity="zero">0 ثانية</item>
+        <item quantity="one">ثانية واحدة</item>
+        <item quantity="two">ثانيتان</item>
+        <item quantity="few">%1$d ثوانٍ</item>
+        <item quantity="many">%1$d ثانية</item>
+        <item quantity="other">%1$d ثانية</item>
+    </plurals>
+    <plurals name="minutes_ago">
+        <item quantity="zero">الآن</item>
+        <item quantity="one">منذ دقيقة</item>
+        <item quantity="two">منذ دقيقتين</item>
+        <item quantity="few">منذ %1$d دقائق</item>
+        <item quantity="many">منذ %1$d دقيقة</item>
+        <item quantity="other">منذ %1$d دقيقة</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="zero">الآن</item>
+        <item quantity="one">منذ ساعة</item>
+        <item quantity="two">منذ ساعتين</item>
+        <item quantity="few">منذ %1$d ساعات</item>
+        <item quantity="many">منذ %1$d ساعة</item>
+        <item quantity="other">منذ %1$d ساعة</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="zero">اليوم</item>
+        <item quantity="one">منذ يوم</item>
+        <item quantity="two">منذ يومين</item>
+        <item quantity="few">منذ %1$d أيام</item>
+        <item quantity="many">منذ %1$d يوماً</item>
+        <item quantity="other">منذ %1$d يوم</item>
+    </plurals>
+</resources>
